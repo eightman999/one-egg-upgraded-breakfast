@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-TEXT = "Fry one egg in chilli oil until the edges go lacy and crisp, then eat it over hot rice with a splash of soy sauce."
+TEXT = "Crack one egg into leftover fried rice, stir-fry hard for 90 seconds, finish with chilli crisp: diner-level breakfast, zero extra shopping."
 
 
 def main():
